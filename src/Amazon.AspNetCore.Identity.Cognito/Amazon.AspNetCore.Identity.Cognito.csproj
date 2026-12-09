@@ -41,9 +41,9 @@
 
   <ItemGroup>
     <PackageReference Include="Amazon.Extensions.CognitoAuthentication" Version="3.1.4" />
-    <PackageReference Include="AWSSDK.CognitoIdentity" Version="4.1.0.5" />
-    <PackageReference Include="AWSSDK.CognitoIdentityProvider" Version="4.1.4.2" />
-    <PackageReference Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.5" />
+    <PackageReference Include="AWSSDK.CognitoIdentity" Version="4.1.0.6" />
+    <PackageReference Include="AWSSDK.CognitoIdentityProvider" Version="4.1.4.3" />
+    <PackageReference Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.6" />
     <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="10.0.100">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
