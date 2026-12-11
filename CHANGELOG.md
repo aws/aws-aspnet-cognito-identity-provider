@@ -1,3 +1,11 @@
+## Release 2026-12-11
+
+### Amazon.AspNetCore.Identity.Cognito (4.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+* Removed the netcoreapp3.1 target framework
+* Added the net10.0 and net11.0 target frameworks
+* Updated dependencies to address known vulnerabilities
+
 ## Release 2026-03-13
 
 ### Amazon.AspNetCore.Identity.Cognito (4.0.2)
