@@ -1,0 +1,11 @@
+{
+  "Projects": [
+    {
+      "Name": "Amazon.AspNetCore.Identity.Cognito",
+      "Type": "Patch",
+      "ChangelogMessages": [
+        "Updated Amazon.Extensions.CognitoAuthentication to version 3.2.0"
+      ]
+    }
+  ]
+}
