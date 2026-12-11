@@ -1,3 +1,8 @@
+## Release 2026-12-11 #2
+
+### Amazon.AspNetCore.Identity.Cognito (4.1.1)
+* Updated Amazon.Extensions.CognitoAuthentication to version 3.2.0
+
 ## Release 2026-12-11
 
 ### Amazon.AspNetCore.Identity.Cognito (4.1.0)
