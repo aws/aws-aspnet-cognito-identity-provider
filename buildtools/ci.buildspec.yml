@@ -3,7 +3,12 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-      dotnet: 8.x
+      dotnet: 10.x
+    commands:
+      # Find and delete the global.json files that were added by CodeBuild. This causes issues when multiple SDKs are installed.
+      - find / -type f -name 'global.json' -delete
+      # The library also targets .NET 11, which needs the .NET 11 SDK to build.
+      - curl -sSL https://dot.net/v1/dotnet-install.sh | bash /dev/stdin --channel 11.0
   build:
     commands:
       - dotnet test test/unit/Amazon.AspNetCore.Identity.Cognito.Tests/Amazon.AspNetCore.Identity.Cognito.Tests.csproj -c Release --logger trx --results-directory ./testresults
