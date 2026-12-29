@@ -72,7 +72,7 @@ public void ConfigureServices(IServiceCollection services)
 {
     ...
     // Adds your own instance of Amazon Cognito clients 
-    // cognitoIdentityProvider and cognitoUserPool are variables you would have instanciated yourself
+    // cognitoIdentityProvider and cognitoUserPool are variables you would have instantiated yourself
     services.AddSingleton<IAmazonCognitoIdentityProvider>(cognitoIdentityProvider);
     services.AddSingleton<CognitoUserPool>(cognitoUserPool);
 

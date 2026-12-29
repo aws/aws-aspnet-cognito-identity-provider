@@ -78,7 +78,7 @@ public void ConfigureServices(IServiceCollection services)
 {
     ...
     // Adds your own instance of Amazon Cognito clients 
-    // cognitoIdentityProvider and cognitoUserPool are variables you would have instanciated yourself
+    // cognitoIdentityProvider and cognitoUserPool are variables you would have instantiated yourself
     services.AddSingleton<IAmazonCognitoIdentityProvider>(cognitoIdentityProvider);
     services.AddSingleton<CognitoUserPool>(cognitoUserPool);
 
@@ -123,7 +123,7 @@ public async Task<IdentityResult> CreateAsync(TUser user, string password, IDict
 
 # Explore the documentation and sample application
 
-Feel free to explore the [documentation folder](https://github.com/aws/aws-aspnet-cognito-identity-provider/tree/master/docs) and the [sample application](https://github.com/aws/aws-aspnet-cognito-identity-provider/tree/master/samples). These two resources provide additionnal examples on how to use the library with your ASP.NET Core web application.
+Feel free to explore the [documentation folder](https://github.com/aws/aws-aspnet-cognito-identity-provider/tree/master/docs) and the [sample application](https://github.com/aws/aws-aspnet-cognito-identity-provider/tree/master/samples). These two resources provide additional examples on how to use the library with your ASP.NET Core web application.
 
 # Getting Help
 

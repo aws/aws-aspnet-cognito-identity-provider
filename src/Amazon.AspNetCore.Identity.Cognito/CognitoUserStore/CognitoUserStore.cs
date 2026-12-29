@@ -126,7 +126,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
         /// </summary>
         /// <param name="user">The user to change the password for.</param>
         /// <param name="currentPassword">The current password of the user.</param>
-        /// <param name="newPassword">The new passord for the user.</param>
+        /// <param name="newPassword">The new password for the user.</param>
         /// The <see cref="Task"/> that represents the asynchronous operation, containing the <see cref="IdentityResult"/>
         /// of the operation.
         public virtual async Task<IdentityResult> ChangePasswordAsync(TUser user, string currentPassword, string newPassword, CancellationToken cancellationToken)

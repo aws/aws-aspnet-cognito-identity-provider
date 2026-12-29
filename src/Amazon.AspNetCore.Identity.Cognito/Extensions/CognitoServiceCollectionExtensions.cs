@@ -99,7 +99,7 @@ namespace Microsoft.Extensions.DependencyInjection
 
     internal static class CognitoUserPoolFactory
     {
-        private const string MissingConfigurationExceptionMessage = "No IConfiguration object instance was found in the service collection. Could not instanciate a CognitoUserPool object.";
+        private const string MissingConfigurationExceptionMessage = "No IConfiguration object instance was found in the service collection. Could not instantiate a CognitoUserPool object.";
         private static readonly string _assemblyFileVersion = GetAssemblyFileVersion();
         private static readonly string _userAgentSuffix = $"lib/CognitoASPNETCoreIdentityProvider#{_assemblyFileVersion}";
 
