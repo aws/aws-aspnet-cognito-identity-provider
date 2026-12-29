@@ -32,15 +32,15 @@ namespace Amazon.AspNetCore.Identity.Cognito
         public static readonly CognitoSignInResult PasswordResetRequired = new CognitoSignInResult { RequiresPasswordReset = true };
 
         /// <summary>
-        ///  Returns a flag indication whether changing the password is required.
+        ///  Returns a flag indicating whether changing the password is required.
         /// </summary>
-        /// <returns>A flag indication whether changing the password is required.</returns>
+        /// <returns>A flag indicating whether changing the password is required.</returns>
         public bool RequiresPasswordChange { get; protected set; }
 
         /// <summary>
-        ///  Returns a flag indication whether reseting the password is required.
+        ///  Returns a flag indicating whether resetting the password is required.
         /// </summary>
-        /// <returns>A flag indication whether reseting the password is required.</returns>
+        /// <returns>A flag indicating whether resetting the password is required.</returns>
         public bool RequiresPasswordReset { get; protected set; }
 
         /// <summary>

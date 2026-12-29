@@ -17,7 +17,7 @@ The ASP.NET Core Identity Provider maps all the attributes of the user pool, inc
 
 It does not support creating new custom attributes as this is a sensitive operation. **Custom attributes cannot be removed or changed once they are added to the user pool.**
 
-For this reason, we suggest you manually create each attribute needed or carefully assess the need to programatically create them.
+For this reason, we suggest you manually create each attribute needed or carefully assess the need to programmatically create them.
 
 ## Add claims for a CognitoUser
 

@@ -85,7 +85,7 @@ The CognitoUserManager class exposes the following methods to verify an email or
 
 ```csharp
 /// <summary>
-/// Confirms the email of an user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
+/// Confirms the email of a user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
 /// This operation requires a logged in user.
 /// </summary>
 /// <param name="user">The user to validate the token against.</param>
@@ -97,7 +97,7 @@ The CognitoUserManager class exposes the following methods to verify an email or
 Task<IdentityResult> ConfirmEmailAsync(TUser user, string confirmationCode);
 
 /// <summary>
-/// Confirms the phone number of an user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
+/// Confirms the phone number of a user by validating that a phone number confirmation token is valid for the specified <paramref name="user"/>.
 /// This operation requires a logged in user.
 /// </summary>
 /// <param name="user">The user to validate the token against.</param>

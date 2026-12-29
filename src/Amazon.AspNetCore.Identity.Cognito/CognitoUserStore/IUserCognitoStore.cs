@@ -24,8 +24,8 @@ namespace Amazon.AspNetCore.Identity.Cognito
 {
     /// <summary>
     /// Provides an abstraction for a store which manages Cognito accounts.
-    /// This includes Cognito specific methods such has handling the auth workflow,
-    /// Retrieving the user status or changing/reseting the password.
+    /// This includes Cognito specific methods such as handling the auth workflow,
+    /// Retrieving the user status or changing/resetting the password.
     /// </summary>
     /// <typeparam name="TUser">The type encapsulating a user.</typeparam>
     public interface IUserCognitoStore<TUser> : IDisposable where TUser : class
@@ -43,7 +43,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
         /// </summary>
         /// <param name="user">The user to change the password for.</param>
         /// <param name="currentPassword">The current password of the user.</param>
-        /// <param name="newPassword">The new passord for the user.</param>
+        /// <param name="newPassword">The new password for the user.</param>
         /// <returns>The <see cref="Task"/> that represents the asynchronous operation, containing a boolean set to true if changing the password was successful, false otherwise.</returns>
         Task<IdentityResult> ChangePasswordAsync(TUser user, string currentPassword, string newPassword, CancellationToken cancellationToken);
 

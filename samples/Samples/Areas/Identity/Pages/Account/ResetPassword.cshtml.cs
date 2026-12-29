@@ -81,7 +81,7 @@ namespace Samples.Areas.Identity.Pages.Account
             }
             else
             {
-                _logger.LogInformation("Unable to rest password for user with ID '{UserId}'.", user.UserID);
+                _logger.LogInformation("Unable to reset password for user with ID '{UserId}'.", user.UserID);
                 foreach (var item in result.Errors)
                 {
                     ModelState.AddModelError(item.Code, item.Description);

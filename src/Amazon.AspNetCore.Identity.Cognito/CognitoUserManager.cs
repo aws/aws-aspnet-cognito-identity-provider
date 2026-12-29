@@ -31,7 +31,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
 {
     public class CognitoUserManager<TUser> : UserManager<TUser> where TUser : CognitoUser
     {
-        // This specific type is needed to accomodate all the interfaces it implements.
+        // This specific type is needed to accommodate all the interfaces it implements.
         private readonly CognitoUserStore<TUser> _userStore;
         private IHttpContextAccessor _httpContextAccessor;
 
@@ -480,7 +480,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
         }
 
         /// <summary>
-        /// Confirms the email of an user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
+        /// Confirms the email of a user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
         /// This operation requires a logged in user.
         /// </summary>
         /// <param name="user">The user to validate the token against.</param>
@@ -497,7 +497,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
         }
 
         /// <summary>
-        /// Confirms the phone number of an user by validating that an email confirmation token is valid for the specified <paramref name="user"/>.
+        /// Confirms the phone number of a user by validating that a phone number confirmation token is valid for the specified <paramref name="user"/>.
         /// This operation requires a logged in user.
         /// </summary>
         /// <param name="user">The user to validate the token against.</param>

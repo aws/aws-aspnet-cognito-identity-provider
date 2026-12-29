@@ -32,7 +32,7 @@ namespace Microsoft.Extensions.Configuration
         private const string MissingKeyExceptionMessage = "The {0} key/value pair is missing or empty in the IConfiguration instance";
 
         /// <summary>
-        /// Constructs an AWSCognitoClientOptions class with the options specifed in the "AWS" section in the IConfiguration object.
+        /// Constructs an AWSCognitoClientOptions class with the options specified in the "AWS" section in the IConfiguration object.
         /// </summary>
         /// <param name="config">The IConfiguration instance</param>
         /// <returns>The AWSCognitoClientOptions containing the cognito secrets.</returns>

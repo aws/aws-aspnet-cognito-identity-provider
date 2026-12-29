@@ -23,7 +23,7 @@ namespace Amazon.AspNetCore.Identity.Cognito
 {
     public class CognitoPasswordValidator : IPasswordValidator<CognitoUser>
     {
-        // This is the list of what is considered to be a special characters by Cognito
+        // This is the list of what is considered to be special characters by Cognito
         // See: https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-policies.html
         private static readonly char[] CognitoSymbols = { '^', '$', '*', '.', '[', ']', '{', '}', '(', ')', '?', '-', '"', '!', '@', '#', '%', '&', '/', '\\', ',', '>', '<', '\'', ':', ';', '|', '_', '~', '`' };
 
